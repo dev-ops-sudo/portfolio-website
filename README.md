@@ -23,7 +23,7 @@ npm run dev
 ```
 
 - **Frontend:** http://localhost:5173  
-- **API:** http://localhost:5000  
+
 
 ## Email setup (recommended)
 
@@ -32,9 +32,7 @@ npm run dev
 3. Edit `server/.env`:
 
 ```
-SMTP_USER=devanshk0011@gmail.com
-SMTP_PASS=your_16_char_app_password
-CONTACT_TO=devanshk0011@gmail.com
+
 ```
 
 Submissions are also saved to `server/data/inbox.json` if email is not configured.
