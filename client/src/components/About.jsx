@@ -209,37 +209,19 @@ export default function About() {
                       gap: "1rem"
                     }}>
                       {/* HIGHLIGHTED Education Card in About */}
-                      <div style={{ 
-                        background: "rgba(255, 255, 255, 0.8)", 
-                        padding: "1rem", 
-                        borderRadius: "10px", 
-                        border: "1.5px solid var(--theme-color)",
-                        boxShadow: "0 4px 15px var(--theme-color-glow)" 
-                      }}>
+                      <div className="about-spec-card highlight-card">
                         <div style={{ fontFamily: "var(--tech)", color: "var(--theme-color-dark)", fontSize: "0.72rem", marginBottom: "0.3rem", fontWeight: "700" }}>🎓 ACADEMIC LOG</div>
                         <div style={{ fontSize: "0.9rem", fontWeight: "800", color: "var(--text-primary)" }}>{profile.educationLine}</div>
                         <div style={{ fontSize: "0.78rem", color: "var(--text-muted)", marginTop: "0.2rem", fontFamily: "var(--sans)" }}>{profile.educationOrg}</div>
                       </div>
 
-                      <div style={{ 
-                        background: "rgba(255, 255, 255, 0.65)", 
-                        padding: "1rem", 
-                        borderRadius: "10px", 
-                        border: "1.5px solid rgba(255, 255, 255, 0.9)",
-                        boxShadow: "var(--glass-shadow)" 
-                      }}>
+                      <div className="about-spec-card">
                         <div style={{ fontFamily: "var(--tech)", color: "var(--theme-color-dark)", fontSize: "0.72rem", marginBottom: "0.3rem", fontWeight: "700" }}>🚀 INTERN ENGAGE</div>
                         <div style={{ fontSize: "0.9rem", fontWeight: "800", color: "var(--text-primary)" }}>{profile.upcomingRole}</div>
                         <div style={{ fontSize: "0.78rem", color: "var(--text-muted)", marginTop: "0.2rem", fontFamily: "var(--sans)" }}>{profile.upcomingOrg}</div>
                       </div>
 
-                      <div style={{ 
-                        background: "rgba(255, 255, 255, 0.65)", 
-                        padding: "1rem", 
-                        borderRadius: "10px", 
-                        border: "1.5px solid rgba(255, 255, 255, 0.9)",
-                        boxShadow: "var(--glass-shadow)" 
-                      }}>
+                      <div className="about-spec-card">
                         <div style={{ fontFamily: "var(--tech)", color: "var(--theme-color-dark)", fontSize: "0.72rem", marginBottom: "0.3rem", fontWeight: "700" }}>📍 REGION GRID</div>
                         <div style={{ fontSize: "0.9rem", fontWeight: "800", color: "var(--text-primary)" }}>{profile.location}</div>
                         <div style={{ fontSize: "0.78rem", color: "var(--text-muted)", marginTop: "0.2rem", fontFamily: "var(--sans)" }}>Active Coordinate</div>

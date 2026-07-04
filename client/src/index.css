@@ -452,3 +452,58 @@ a:hover {
   transition: width 0.3s ease-out;
   width: 0%;
 }
+
+/* About Section Spec Diagnostics Cards */
+.about-spec-card {
+  background: rgba(255, 255, 255, 0.62); 
+  padding: 1rem; 
+  border-radius: 10px; 
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: var(--glass-shadow);
+  transition: var(--transition);
+}
+
+.about-spec-card.highlight-card {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: var(--theme-color);
+  box-shadow: 0 4px 15px var(--theme-color-glow);
+}
+
+/* RETRO SUNSET DARK OVERRIDES FOR BOXES */
+[data-theme="retro"] .hero-highlight-box {
+  background: rgba(74, 0, 102, 0.75) !important;
+  border-color: var(--theme-color) !important;
+}
+
+[data-theme="retro"] .about-spec-card {
+  background: rgba(74, 0, 102, 0.65) !important;
+  border-color: rgba(255, 0, 127, 0.3) !important;
+}
+
+[data-theme="retro"] .about-spec-card.highlight-card {
+  background: rgba(74, 0, 102, 0.85) !important;
+  border-color: var(--theme-color) !important;
+}
+
+/* CYBER HACKER DARK OVERRIDES FOR BOXES */
+[data-theme="hacker"] .hero-highlight-box {
+  background: rgba(14, 20, 36, 0.82) !important;
+  border-color: var(--theme-color) !important;
+}
+
+[data-theme="hacker"] .about-spec-card {
+  background: rgba(14, 20, 36, 0.68) !important;
+  border-color: rgba(57, 255, 20, 0.25) !important;
+}
+
+[data-theme="hacker"] .about-spec-card.highlight-card {
+  background: rgba(14, 20, 36, 0.82) !important;
+  border-color: var(--theme-color) !important;
+}
+
+/* Enforce visibility inside Hacker cards */
+[data-theme="hacker"] .about-spec-card div,
+[data-theme="hacker"] .hero-highlight-box div {
+  color: #39ff14 !important;
+}
+
