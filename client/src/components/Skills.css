@@ -1,0 +1,58 @@
+.skills-group {
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: var(--glass-shadow);
+}
+
+.skills-gauge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.orbit-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  border: 1px solid rgba(255,255,255,0.45);
+  padding: 1rem;
+  border-radius: 12px;
+  transition: var(--transition);
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.01);
+}
+
+.orbit-card:hover {
+  border-color: var(--theme-color);
+  box-shadow: 0 8px 24px var(--theme-color-glow);
+  transform: translateY(-4px);
+}
+
+.orbit-visual {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orbit-abbr {
+  position: absolute;
+  font-family: var(--tech);
+  pointer-events: none;
+}
+
+.orbit-label {
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  margin-top: 0.6rem;
+  text-align: center;
+}
+
+

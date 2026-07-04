@@ -1,0 +1,47 @@
+.projects-grid {
+  display: grid;
+  gap: 1.8rem;
+}
+
+@media (min-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.project-card-3d {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1.8rem;
+  transition: transform 0.15s ease-out, box-shadow 0.15s ease-out, border-color 0.3s;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.blueprint-visual {
+  background: rgba(0, 240, 255, 0.02);
+  border: 1px dashed rgba(0, 240, 255, 0.12);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.blueprint-visual::before {
+  content: 'SCHEMATIC_VIEW';
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  font-family: var(--tech);
+  font-size: 0.6rem;
+  opacity: 0.35;
+  color: var(--theme-color);
+  letter-spacing: 0.1em;
+}

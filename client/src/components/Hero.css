@@ -1,0 +1,173 @@
+.hero {
+  padding-block: clamp(3.5rem, 8vw, 6rem) var(--section-pad);
+  position: relative;
+  background: transparent;
+}
+
+.hero-grid {
+  display: grid;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1.2fr 0.9fr;
+    gap: 3.5rem;
+  }
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 5.5vw, 3.8rem);
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+  color: var(--text-primary);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.hero-role {
+  font-size: 1.15rem;
+  font-family: var(--heading);
+  color: var(--theme-color-dark);
+  margin-bottom: 1.2rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.hero-sub {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin-bottom: 1.8rem;
+  max-width: 36rem;
+}
+
+/* Highlighted Education Focus Card in Hero */
+.hero-highlight-box {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1.5px solid var(--theme-color);
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.5rem;
+  max-width: 38rem;
+  box-shadow: 0 8px 20px var(--theme-color-glow);
+  position: relative;
+}
+
+.highlight-tag {
+  font-family: var(--tech);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--theme-color-dark);
+  background: var(--theme-color-glow);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+/* Glass Console HUD */
+.hud-panel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px dashed var(--border-color);
+  padding: 1rem;
+  border-radius: 12px;
+  margin-top: 1.8rem;
+  box-shadow: var(--glass-shadow);
+}
+
+.hud-metric {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hud-label {
+  font-family: var(--tech);
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 0.15rem;
+}
+
+.hud-val {
+  font-family: var(--heading);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Right Side Car Wrapper */
+.hero-car-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 100%;
+}
+
+.profile-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+}
+
+.hud-social-link {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  color: var(--text-muted);
+  padding: 0.75rem 0.2rem;
+  text-align: center;
+  font-family: var(--heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: 10px;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--glass-shadow);
+}
+
+/* High Contrast Highlighted Buttons for GitHub/LinkedIn */
+.highlight-social-linkedin {
+  border: 1.5px solid #0077b5;
+  color: #0077b5;
+  background: rgba(0, 119, 181, 0.03);
+}
+
+.highlight-social-linkedin:hover {
+  background: #0077b5;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 119, 181, 0.3);
+  transform: translateY(-2px);
+}
+
+.highlight-social-github {
+  border: 1.5px solid #0f172a;
+  color: #0f172a;
+  background: rgba(15, 23, 42, 0.03);
+}
+
+.highlight-social-github:hover {
+  background: #0f172a;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 500px) {
+  .hud-panel {
+    grid-template-columns: 1fr;
+    gap: 0.8rem;
+  }
+  .profile-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
